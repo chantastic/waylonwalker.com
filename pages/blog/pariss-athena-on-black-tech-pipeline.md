@@ -12,7 +12,7 @@ I was particularly inspired by @chantastic episode 103 of the react podcast with
 
 _Based on an episode of react podcast._
 
-🎙 Listen to the full [episode](https://reactpodcast.simplecast.com/episodes/103).
+🎙 Listen to the full [episode](https://chantastic.fm/episodes/103).
 
 ## So Inspirational
 
@@ -64,7 +64,7 @@ For this post don't follow me on Twitter, don't join my newsletter.
 
 Share the episode with a friend.
 
-[react podcast 103](https://reactpodcast.simplecast.com/episodes/103)
+[react podcast 103](https://chantastic.fm/episodes/103)
 
 Follow [@ParissAthena](https://twitter.com/ParissAthena)
 
